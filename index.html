@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>💀 Caza de Espíritus - Halloween Game</title>
+
+  <link rel="icon" href="assets/img/cursor1.webp" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="text-center py-3">
+    <h1>💀 Caza de Espíritus 👻</h1>
+  </header>
+
+  <main class="container-fluid mt-2">
+    <div class="row">
+      <!-- COLUMNA IZQUIERDA: VIDEOJUEGO -->
+      <div class="col-md-8 d-flex justify-content-center align-items-center">
+        <canvas id="gameCanvas" width="950" height="600"></canvas>
+      </div>
+      
+      <!-- COLUMNA DERECHA: INFO, INSTRUCCIONES Y PUNTUACIÓN -->
+      <div class="col-md-4 text-start info-panel">
+        <h3 class="text-warning">🎮 Instrucciones</h3>
+        <p>
+          Haz clic sobre los espíritus antes de que desaparezcan del escenario.<br>
+          Cada uno eliminado suma un punto. 👻<br>
+          ¡Cuidado! Se mueven en direcciones distintas y a distintas velocidades.
+        </p>
+
+        <h5 class="text-info mt-4">📊 Puntuación:</h5>
+        <p id="counter">0</p>
+
+        <hr class="text-light">
+
+        <div class="creator mt-3">
+          <h6 class="text-warning">🧾 Creado por:</h6>
+          <p>
+           Cristina Butanda Carrillo 23200138<br>
+           Daniela Lilian Gomez Perez 23200141<br>
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <audio id="bgMusic" src="assets/img/miusic.mpeg" autoplay loop></audio>
+
+  <script src="main.js"></script>
+</body>
+</html>

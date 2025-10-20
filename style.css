@@ -1,0 +1,51 @@
+body {
+  background: url('assets/img/fondo.jpg') no-repeat center center fixed;
+  background-size: cover;
+  cursor: url('assets/img/cursor2.png'), auto;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+}
+
+header {
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #ffb347;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  border-bottom: 2px solid orange;
+  text-shadow: 2px 2px 4px #000;
+}
+
+#gameCanvas {
+  background-color: rgba(0, 0, 0, 0.4);
+  border: 4px solid orange;
+  border-radius: 15px;
+  box-shadow: 0 0 25px orange;
+}
+
+.info-panel {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px #ff8800;
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#counter {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #ffbf00;
+  text-shadow: 2px 2px 4px #000;
+}
+
+p {
+  font-size: 0.95rem;
+}
+
+.creator p {
+  font-size: 0.9rem;
+  color: #f5deb3;
+}
